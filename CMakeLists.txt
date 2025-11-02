@@ -24,7 +24,11 @@ find_package(SDL2_image REQUIRED)
 find_package(SDL2_mixer REQUIRED)
 find_package(SDL2_ttf REQUIRED)
 
-add_executable(${TARGET} main.cpp)
+add_executable(${TARGET}
+              "src/main.cpp"
+              "src/Game.cpp"
+              "src/SceneMain.cpp"
+            )
 # 链接库
 target_link_libraries(${TARGET} 
                       ${SDL2_LIBRARIES}

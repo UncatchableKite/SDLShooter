@@ -1,0 +1,23 @@
+#ifndef SCENEMAIN_H
+#define SCENEMAIN_H
+
+#include "Scene.h"
+#include "Object.h"
+
+class Game;
+class SceneMain : public Scene
+{
+public:
+    SceneMain();
+    ~SceneMain();
+    
+    void update() override;
+    void render() override;
+    void handleEvent(SDL_Event *event) override;
+    void init() override;
+    void clean() override;
+private:
+    Game &game;
+    Player player;
+};
+#endif // SCENEMAIN_H
